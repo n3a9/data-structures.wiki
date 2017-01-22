@@ -1,0 +1,1 @@
+In this wiki you will be able to explore the implemented API of the data structures in the repository. It will explain the functionality of each method and parameter, and provide the header for each language.
